@@ -1,0 +1,53 @@
+/* Colores y letras de mi portafolio */
+* { box-sizing: border-box; }
+body { margin: 0; background: #faf8f5; color: #2c3036; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; }
+a { color: #704978; }
+.contenedor { max-width: 1080px; margin: auto; padding-left: 26px; padding-right: 26px; }
+.barra { background: white; border-bottom: 1px solid #eae4e5; }
+.navegacion { display: flex; align-items: center; justify-content: space-between; padding-top: 18px; padding-bottom: 18px; gap: 18px; }
+.marca { color: #302a34; font-weight: bold; font-size: 23px; letter-spacing: 2px; text-decoration: none; }
+.marca span { color: #ae829f; }
+nav a { display: inline-block; text-decoration: none; font-weight: bold; margin-left: 20px; font-size: 14px; }
+nav a:hover { text-decoration: underline; }
+.hero { padding-top: 65px; padding-bottom: 60px; }
+.hero-caja { display: flex; gap: 65px; align-items: center; }
+.hero-texto { flex: 1; }
+.etiqueta { color: #865c82; text-transform: uppercase; font-weight: bold; font-size: 12px; letter-spacing: 2px; }
+h1 { font-size: 49px; line-height: 1.14; margin: 18px 0 22px; letter-spacing: -1px; color: #2b2730; }
+h2 { font-size: 32px; line-height: 1.25; color: #302a34; }
+h3 { font-size: 20px; margin-bottom: 9px; color: #302a34; }
+p { margin-top: 0; }
+.intro { font-size: 17px; color: #595860; max-width: 600px; }
+.foto { width: 310px; height: 385px; object-fit: cover; object-position: center 20%; border-radius: 14px; box-shadow: 16px 16px 0 #ece3e8; }
+.boton { display: inline-block; margin: 12px 10px 4px 0; background: #6d4c71; color: white; font-weight: bold; border-radius: 6px; padding: 11px 20px; text-decoration: none; font-size: 14px; }
+.boton:hover { background: #543759; }
+.boton-claro { background: #eee4e9; color: #5b3a60; }
+.boton-claro:hover { background: #e4d5dd; }
+.seccion { padding-top: 36px; padding-bottom: 58px; }
+.fondo-blanco { background: #fff; }
+.subtitulo { max-width: 690px; color: #66616a; margin-bottom: 28px; }
+.tarjetas { display: flex; gap: 22px; }
+.tarjeta { flex: 1; background: #fff; border: 1px solid #e9e2e5; border-radius: 12px; padding: 27px; }
+.tarjeta p { color: #66616a; }
+.tarjeta a { font-weight: bold; }
+.numero { color: #9c7595; font-weight: bold; font-size: 13px; }
+.titulo-pagina { padding-top: 55px; padding-bottom: 20px; }
+.titulo-pagina h1 { font-size: 43px; }
+.panel { background: #fff; border: 1px solid #ece6e8; padding: 29px; border-radius: 12px; margin-bottom: 24px; }
+.certificado { display: block; width: 100%; max-width: 780px; height: auto; margin: 24px auto; border: 1px solid #e8e1e3; }
+.datos { margin-top: 22px; padding-top: 20px; border-top: 1px solid #e8e1e3; }
+.datos p { margin-bottom: 7px; }
+.pie { padding: 22px 0; background: #302a34; color: #f0e9ee; font-size: 13px; }
+.pie-fila { display: flex; justify-content: space-between; gap: 20px; }
+.pie a { color: white; }
+/* Para que tambien se vea bien en el celular */
+@media (max-width: 700px) {
+ .navegacion, .hero-caja, .tarjetas, .pie-fila { flex-direction: column; align-items: flex-start; }
+ nav a { margin: 0 14px 0 0; }
+ .hero { padding-top: 35px; }
+ h1 { font-size: 37px; }
+ .titulo-pagina h1 { font-size: 35px; }
+ .foto { width: 250px; height: 310px; }
+ .hero-caja { gap: 30px; }
+ .tarjeta { width: 100%; }
+}

@@ -1,0 +1,11 @@
+PORTAFOLIO DE ALIN RODRÍGUEZ
+
+Sube a GitHub todos los archivos y la carpeta archivos, manteniendo los nombres y las carpetas.
+
+La carpeta archivos contiene el certificado y los dos proyectos en PDF, además del código main.c de Próxima Estación.
+
+Conserva index.html, acreditaciones.html, proyectos.html, style.css, foto_alin.jpg y certificado_akamai.jpg en la raíz.
+
+Después visita https://alinrdz.github.io/portafolio-final/ para revisar.
+
+Nota: GitHub Pages publica todo el contenido del repositorio, incluidos la foto y el correo.
