@@ -1,0 +1,12 @@
+PORTAFOLIO BASICO
+
+Archivos para subir a GitHub: index.html, acreditaciones.html, proyectos.html, style.css.
+
+ANTES DE ENTREGAR:
+1. Cambia [escribe aqui tu correo] en index.html por tu correo.
+2. Coloca una foto tuya en la misma carpeta con el nombre foto.jpg.
+3. Coloca tu constancia real de Akamai en la misma carpeta con el nombre akamai.pdf.
+4. Sube estos archivos (NO el ZIP) a la raiz del repositorio de GitHub Pages.
+5. Comprueba que funcionen los enlaces Inicio, Acreditaciones, Proyectos, foto y constancia.
+
+Si ya tienes el sitio anterior en GitHub, sube los HTML y style.css nuevos con sus MISMOS nombres y confirma el reemplazo. No necesitas crear otro repositorio.
